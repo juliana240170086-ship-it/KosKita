@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_welcome_wave"
+    android:paddingHorizontal="16dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="18dp"
+    tools:context=".WelcomeActivity">
+
+    <!-- Logo Huruf K KosKita -->
+    <FrameLayout
+        android:id="@+id/logoContainer"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_logo_k_pin" />
+    </FrameLayout>
+
+    <!-- Hati Kecil di Atas Huruf "i" pada KosKita -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="58dp"
+        android:rotation="12"
+        android:text="@string/icon_heart_filled"
+        android:textColor="@color/welcome_heart_coral"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@id/titleKosKitaRow"
+        app:layout_constraintEnd_toEndOf="@id/titleKosKitaRow"
+        app:layout_constraintStart_toStartOf="@id/titleKosKitaRow" />
+
+    <!-- Judul KosKita -->
+    <LinearLayout
+        android:id="@+id/titleKosKitaRow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoContainer">
+
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/welcome_brand_prefix"
+            android:textColor="@color/welcome_title_maroon"
+            android:textSize="36sp"
+            android:textStyle="normal" />
+
+        <TextView
+            android:id="@+id/tvAppTitleAccent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/welcome_brand_suffix"
+            android:textColor="@color/welcome_title_accent"
+            android:textSize="36sp"
+            android:textStyle="normal" />
+    </LinearLayout>
+
+    <!-- Garis Dekorasi Tipis di Bawah Judul -->
+    <View
+        android:id="@+id/dividerUnderTitle"
+        android:layout_width="136dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="2dp"
+        android:background="@color/welcome_divider_main"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titleKosKitaRow" />
+
+    <!-- Tagline Utama -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp"
+        android:text="@string/welcome_hero_tagline"
+        android:textAlignment="center"
+        android:textColor="@color/welcome_text_brown"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dividerUnderTitle" />
+
+    <!-- Garis Aksen Kecil di Bawah Tagline -->
+    <View
+        android:id="@+id/dividerUnderTagline"
+        android:layout_width="112dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="6dp"
+        android:background="@color/welcome_divider_sub"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTagline" />
+
+    <!-- Kartu 4 Fitur Utama (Rata Kiri-Kanan 4 Kolom Seimbang) -->
+    <LinearLayout
+        android:id="@+id/cardFourFeatures"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_card_white"
+        android:baselineAligned="false"
+        android:elevation="2dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dividerUnderTagline">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <TextView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@color/welcome_feature_icon_bg"
+                android:gravity="center"
+                android:text="@string/welcome_icon_search"
+                android:textSize="17sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="1dp"
+                android:text="@string/welcome_feat_search"
+                android:textAlignment="center"
+                android:textColor="@color/welcome_text_brown"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <TextView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@color/welcome_feature_icon_bg"
+                android:gravity="center"
+                android:text="@string/welcome_icon_booking"
+                android:textSize="17sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="1dp"
+                android:text="@string/welcome_feat_booking"
+                android:textAlignment="center"
+                android:textColor="@color/welcome_text_brown"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <TextView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@color/welcome_feature_icon_bg"
+                android:gravity="center"
+                android:text="@string/welcome_icon_trusted"
+                android:textSize="17sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="1dp"
+                android:text="@string/welcome_feat_trusted"
+                android:textAlignment="center"
+                android:textColor="@color/welcome_text_brown"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <TextView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@color/welcome_feature_icon_bg"
+                android:gravity="center"
+                android:text="@string/welcome_icon_support"
+                android:textSize="17sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="1dp"
+                android:text="@string/welcome_feat_support"
+                android:textAlignment="center"
+                android:textColor="@color/welcome_text_brown"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Kalimat Bergaya Tulisan Tangan -->
+    <TextView
+        android:id="@+id/tvHandwritingCaption"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp"
+        android:rotation="-4"
+        android:text="@string/welcome_handwriting_caption"
+        android:textAlignment="center"
+        android:textColor="@color/welcome_title_maroon"
+        android:textSize="18sp"
+        android:textStyle="bold|italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardFourFeatures" />
+
+    <!-- Tombol Mulai Sekarang -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnStartNow"
+        android:layout_width="0dp"
+        android:layout_height="54dp"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/bg_btn_terracotta"
+        android:elevation="3dp"
+        android:gravity="center"
+        android:paddingHorizontal="20dp"
+        android:text="@string/welcome_btn_start_now"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/dotsIndicatorRow"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 3 Titik Indikator Bawah -->
+    <LinearLayout
+        android:id="@+id/dotsIndicatorRow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/layoutLoginPrompt"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:layout_width="14dp"
+            android:layout_height="8dp"
+            android:background="@color/welcome_dot_active" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="6dp"
+            android:background="@color/welcome_dot_inactive" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="6dp"
+            android:background="@color/welcome_dot_inactive" />
+    </LinearLayout>
+
+    <!-- Teks Sudah punya akun? Masuk (Naik Melewati Gelombang) -->
+    <LinearLayout
+        android:id="@+id/layoutLoginPrompt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="56dp"
+        android:background="@drawable/bg_card_white"
+        android:elevation="3dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/already_have_account"
+            android:textColor="@color/welcome_text_brown"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvLoginLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:paddingVertical="2dp"
+            android:text="@string/link_login"
+            android:textColor="@color/welcome_dot_active"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

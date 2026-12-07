@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/homeRootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="96dp">
+
+            <!-- Area Atas: Gelombang Latar + Header + Sapaan + Ilustrasi Rumah Berbatas Rapi -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="232dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:alpha="0.92"
+                    android:contentDescription="@string/home_top_wave_desc"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/bg_home_top_wave" />
+
+                <View
+                    android:id="@+id/viewHeaderWaveOverlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:paddingTop="14dp">
+
+                    <!-- Baris Logo, Mode Terang/Gelap, Notif & Profil -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="18dp">
+
+                        <ImageView
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:contentDescription="@string/app_name"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_logo_k_pin"
+                            app:tint="@color/primary_terracotta" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif"
+                                android:letterSpacing="-0.02"
+                                android:text="@string/app_name"
+                                android:textColor="@color/primary_terracotta"
+                                android:textSize="21sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif"
+                                android:text="@string/home_header_tagline"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Toggle Terang / Gelap Aktif -->
+                        <LinearLayout
+                            android:id="@+id/btnThemeToggleHome"
+                            android:layout_width="64dp"
+                            android:layout_height="30dp"
+                            android:background="@color/bg_surface"
+                            android:clickable="true"
+                            android:elevation="2dp"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:paddingHorizontal="6dp">
+
+                            <ImageView
+                                android:id="@+id/ivSunTheme"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:layout_weight="1"
+                                android:contentDescription="@string/theme_light_desc"
+                                android:src="@drawable/ic_sun_warm" />
+
+                            <ImageView
+                                android:id="@+id/ivMoonTheme"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:layout_weight="1"
+                                android:contentDescription="@string/theme_dark_desc"
+                                android:src="@drawable/ic_moon_dark" />
+                        </LinearLayout>
+
+                        <ImageButton
+                            android:id="@+id/btnNotifHome"
+                            android:layout_width="34dp"
+                            android:layout_height="34dp"
+                            android:layout_marginStart="4dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="@string/title_payment_reminder"
+                            android:src="@android:drawable/ic_popup_reminder"
+                            app:tint="@color/text_primary" />
+
+                        <ImageButton
+                            android:id="@+id/btnProfileAvatarHome"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:layout_marginStart="4dp"
+                            android:background="@color/bg_surface"
+                            android:contentDescription="@string/nav_profile"
+                            android:padding="7dp"
+                            android:scaleType="fitCenter"
+                            android:src="@android:drawable/ic_menu_myplaces"
+                            app:tint="@color/primary_terracotta" />
+                    </LinearLayout>
+
+                    <!-- Sapaan + Ilustrasi Rumah Berbatas Rapi Sisi Kanan -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="18dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvGreetingHome"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif"
+                                android:letterSpacing="-0.02"
+                                android:text="@string/greeting_default"
+                                android:textColor="@color/text_primary"
+                                android:textSize="25sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:fontFamily="sans-serif"
+                                android:text="@string/home_subtitle"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/cardHomeHouseIllustration"
+                            android:layout_width="148dp"
+                            android:layout_height="112dp"
+                            android:layout_marginStart="8dp"
+                            app:cardBackgroundColor="@color/bg_surface"
+                            app:cardCornerRadius="16dp"
+                            app:cardElevation="2dp"
+                            app:strokeColor="@color/border_subtle"
+                            app:strokeWidth="1dp">
+
+                            <ImageView
+                                android:id="@+id/ivHomeIllustrationHouse"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:contentDescription="@string/home_house_illust_desc"
+                                android:padding="4dp"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/img_home_house_illust" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Search Bar + Tombol Filter -->
+            <LinearLayout
+                android:id="@+id/barSearchHome"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginTop="6dp"
+                android:background="@color/bg_surface"
+                android:elevation="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingEnd="8dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@string/nav_search"
+                    android:src="@android:drawable/ic_menu_search"
+                    app:tint="@color/text_secondary" />
+
+                <EditText
+                    android:id="@+id/etSearchHome"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="sans-serif"
+                    android:hint="@string/search_hint_home"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:singleLine="true"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <ImageButton
+                    android:id="@+id/btnFilterKosHome"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@color/bg_surface_alt"
+                    android:contentDescription="@string/home_filter_kos_desc"
+                    android:padding="7dp"
+                    android:scaleType="fitCenter"
+                    android:src="@android:drawable/ic_menu_preferences"
+                    app:tint="@color/primary_terracotta" />
+            </LinearLayout>
+
+            <!-- Banner Hero Merah Bata -->
+            <LinearLayout
+                android:id="@+id/bannerPromoHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_btn_terracotta"
+                android:elevation="3dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif"
+                        android:lineSpacingExtra="2dp"
+                        android:text="@string/banner_title"
+                        android:textColor="@color/home_banner_text_white"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/home_hero_banner_sub"
+                        android:textColor="@color/home_banner_sub_light"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:id="@+id/btnSeeBannerHome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:alpha="0.85"
+                        android:background="@color/bg_surface"
+                        android:clickable="false"
+                        android:enabled="false"
+                        android:focusable="false"
+                        android:fontFamily="sans-serif"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="6dp"
+                        android:text="@string/home_btn_see_now"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="104dp"
+                    android:layout_height="104dp"
+                    android:layout_marginStart="10dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/bg_building_welcome" />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <!-- Wadah Kategori -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/bg_surface"
+                android:elevation="2dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="3dp"
+                        android:layout_height="16dp"
+                        android:background="@color/primary_terracotta" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/section_category"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvSeeAllCategoriesHome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/see_all"
+                        android:textColor="@color/primary_terracotta"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:id="@+id/btnCatPutri"
+                            android:layout_width="76dp"
+                            android:layout_height="108dp"
+                            android:layout_marginEnd="10dp"
+                            android:background="@color/bg_surface_alt"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:padding="6dp">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                app:cardCornerRadius="23dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:contentDescription="@string/cat_putri"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/ic_cat_putri" />
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:fontFamily="sans-serif"
+                                android:gravity="center"
+                                android:lineSpacingExtra="1dp"
+                                android:text="@string/cat_putri"
+                                android:textColor="@color/text_primary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btnCatPutra"
+                            android:layout_width="76dp"
+                            android:layout_height="108dp"
+                            android:layout_marginEnd="10dp"
+                            android:background="@color/bg_surface_alt"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:padding="6dp">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                app:cardCornerRadius="23dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:contentDescription="@string/cat_putra"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/ic_cat_putra" />
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:fontFamily="sans-serif"
+                                android:gravity="center"
+                                android:lineSpacingExtra="1dp"
+                                android:text="@string/cat_putra"
+                                android:textColor="@color/text_primary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btnCatExclusive"
+                            android:layout_width="76dp"
+                            android:layout_height="108dp"
+                            android:layout_marginEnd="10dp"
+                            android:background="@color/bg_surface_alt"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:padding="6dp">
+
+                            <LinearLayout
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                android:background="@color/bg_surface"
+                                android:gravity="center">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:contentDescription="@string/cat_exclusive"
+                                    android:src="@android:drawable/btn_star_big_on"
+                                    app:tint="@color/home_star_gold" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:fontFamily="sans-serif"
+                                android:gravity="center"
+                                android:lineSpacingExtra="1dp"
+                                android:text="@string/cat_exclusive"
+                                android:textColor="@color/text_primary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btnCatNearest"
+                            android:layout_width="76dp"
+                            android:layout_height="108dp"
+                            android:background="@color/bg_surface_alt"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:padding="6dp">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="46dp"
+                                android:layout_height="46dp"
+                                app:cardCornerRadius="23dp"
+                                app:cardElevation="0dp">
+
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:contentDescription="@string/home_cat_nearest_desc"
+                                    android:scaleType="centerCrop"
+                                    android:src="@drawable/ic_cat_terdekat" />
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:fontFamily="sans-serif"
+                                android:gravity="center"
+                                android:lineSpacingExtra="1dp"
+                                android:text="@string/home_cat_nearest"
+                                android:textColor="@color/text_primary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </HorizontalScrollView>
+            </LinearLayout>
+
+            <!-- Section: Pilihan Kos Terfavorit -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="18dp">
+
+                <View
+                    android:layout_width="3dp"
+                    android:layout_height="16dp"
+                    android:background="@color/primary_terracotta" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/home_section_favorite_kos"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvSeeAllFavHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/see_all"
+                    android:textColor="@color/primary_terracotta"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progressHome"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:indeterminateTint="@color/primary_terracotta"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvEmptyHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/bg_surface"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:padding="20dp"
+                android:text="@string/empty_data_home"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvKosHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:paddingHorizontal="18dp" />
+
+            <!-- Banner Promo Bawah -->
+            <LinearLayout
+                android:id="@+id/cardPromoBottomHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/bg_surface"
+                android:elevation="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="14dp">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:contentDescription="@string/home_promo_icon_desc"
+                    android:src="@android:drawable/ic_dialog_info"
+                    app:tint="@color/primary_terracotta" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/home_promo_bottom_title"
+                        android:textColor="@color/text_primary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/home_promo_bottom_desc"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnCekPromoBottomHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_btn_terracotta"
+                    android:fontFamily="sans-serif"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="7dp"
+                    android:text="@string/home_btn_check_promo"
+                    android:textColor="@color/home_banner_text_white"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Tombol Tambah Listing Kos (+) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddKos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        android:contentDescription="@string/title_add_kos"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/primary_terracotta"
+        app:tint="@color/home_banner_text_white" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

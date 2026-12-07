@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Dasar & Netral -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_screen">#F9F4EF</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_cream">#F9F4EF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_input">#F3EDE7</color>
+    <color name="bg_surface_alt">#F3EDE7</color>
+    <color name="border_subtle">#E8DFD8</color>
+    <color name="divider_color">#E8DFD8</color>
+
+    <!-- Warna Utama & Aksen KosKita -->
+    <color name="primary_terracotta">#7D352B</color>
+    <color name="primary_terracotta_dark">#5E251D</color>
+    <color name="banner_red">#B83B33</color>
+    <color name="accent_soft_pink">#F7E5E2</color>
+    <color name="star_yellow">#F5A623</color>
+    <color name="heart_red">#D9383A</color>
+
+    <!-- Warna Teks -->
+    <color name="text_primary">#2A1B18</color>
+    <color name="text_secondary">#7A6E6B</color>
+    <color name="text_hint">#A39895</color>
+
+    <!-- Warna Chip Kategori -->
+    <color name="chip_cat_1">#F7E7E4</color>
+    <color name="chip_cat_2">#FCEAE8</color>
+    <color name="chip_cat_3">#E7EFF8</color>
+    <color name="chip_cat_4">#FDF1E3</color>
+
+    <!-- Warna Pengingat Pembayaran (Reminder) -->
+    <color name="reminder_bg_screen">#FBF6F3</color>
+    <color name="reminder_text_dark">#241B18</color>
+    <color name="reminder_text_muted">#5E524E</color>
+    <color name="reminder_maroon">#8E2418</color>
+    <color name="reminder_banner_bg">#FDECE6</color>
+    <color name="reminder_alert_red">#D34334</color>
+    <color name="reminder_card_white">#FFFFFF</color>
+    <color name="reminder_badge_active_bg">#E6F6EC</color>
+    <color name="reminder_badge_active_text">#1E7E43</color>
+    <color name="reminder_days_pill_bg">#FEF3C7</color>
+    <color name="reminder_days_pill_text">#B45309</color>
+    <color name="reminder_countdown_box_bg">#3A231F</color>
+    <color name="reminder_info_amber">#D97706</color>
+
+    <!-- Warna Halaman Welcome -->
+    <color name="welcome_heart_coral">#D96B59</color>
+    <color name="welcome_title_maroon">#5E160E</color>
+    <color name="welcome_title_accent">#C85A48</color>
+    <color name="welcome_divider_main">#D98B7C</color>
+    <color name="welcome_text_brown">#4A251F</color>
+    <color name="welcome_divider_sub">#E4A396</color>
+    <color name="welcome_feature_icon_bg">#FBE5DF</color>
+    <color name="welcome_dot_active">#8E2418</color>
+    <color name="welcome_dot_inactive">#E5B4AA</color>
+
+    <!-- Warna Bottom Sheet Pembayaran -->
+    <color name="pay_sheet_handle">#D6CBC1</color>
+    <color name="pay_sheet_hero_sub">#FDE8E4</color>
+    <color name="pay_sheet_bank_bg">#E3F2FD</color>
+    <color name="pay_sheet_bank_accent">#1565C0</color>
+    <color name="pay_sheet_wallet_bg">#F3E5F5</color>
+    <color name="pay_sheet_wallet_accent">#7B1FA2</color>
+    <color name="pay_sheet_cash_bg">#E8F5E9</color>
+    <color name="pay_sheet_cash_accent">#2E7D32</color>
+
+    <!-- Warna Tab Favorit, Home & Laporan -->
+    <color name="fav_banner_sub">#FDE8E4</color>
+    <color name="fav_green_bg">#E8F5E9</color>
+    <color name="fav_green_accent">#2E7D32</color>
+    <color name="fav_amber_bg">#FFF8E1</color>
+    <color name="fav_amber_accent">#F57F17</color>
+    <color name="fav_blue_bg">#E3F2FD</color>
+    <color name="fav_blue_accent">#1565C0</color>
+    <color name="home_banner_text_white">#FFFFFF</color>
+    <color name="home_banner_sub_light">#FDE8E4</color>
+    <color name="home_star_gold">#F4B400</color>
+    <color name="report_paid_green">#1E7E43</color>
+    <color name="overlay_photo_counter">#802A1B18</color>
+</resources>

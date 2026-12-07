@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308498730300",
+    "project_id": "koskita-658b2",
+    "storage_bucket": "koskita-658b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308498730300:android:3b24beb92674fa542de239",
+        "android_client_info": {
+          "package_name": "com.juliana.koskita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEnq1LgG-7CtVs8Zqn1uTBzVMUrrzi-YQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

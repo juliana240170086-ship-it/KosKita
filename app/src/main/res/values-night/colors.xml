@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_screen">#14100F</color>
+    <color name="bg_surface">#1E1816</color>
+    <color name="bg_cream">#14100F</color>
+    <color name="bg_card">#221B19</color>
+    <color name="bg_input">#2B221F</color>
+
+    <color name="primary_terracotta">#D97768</color>
+    <color name="primary_terracotta_dark">#B3584B</color>
+    <color name="banner_red">#C94A41</color>
+    <color name="accent_soft_pink">#3A2320</color>
+
+    <color name="text_primary">#F5ECE8</color>
+    <color name="text_secondary">#C7B8B3</color>
+    <color name="text_hint">#8E7F7A</color>
+    <color name="divider_color">#342926</color>
+
+    <color name="star_yellow">#F5B63B</color>
+    <color name="heart_red">#E55355</color>
+    <color name="chip_cat_1">#382421</color>
+    <color name="chip_cat_2">#3D2220</color>
+    <color name="chip_cat_3">#202D3C</color>
+    <color name="chip_cat_4">#382C1E</color>
+
+    <color name="bg_surface_alt">#261E1C</color>
+    <color name="border_subtle">#342926</color>
+</resources>

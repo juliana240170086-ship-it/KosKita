@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="800dp"
+    android:viewportWidth="360"
+    android:viewportHeight="800">
+
+    <!-- Latar Belakang Utama Krem Hangat -->
+    <path
+        android:fillColor="#FBF3EE"
+        android:pathData="M0,0 L360,0 L360,800 L0,800 Z" />
+
+    <!-- Gelombang Ombak Lembut Kiri Atas (Lapisan Belakang) -->
+    <path
+        android:fillColor="#F2D4CC"
+        android:pathData="M0,0 L205,0 C180,52 128,56 96,94 C68,128 54,172 0,192 Z" />
+
+    <!-- Gelombang Ombak Terakota Kiri Atas (Lapisan Depan) -->
+    <path
+        android:fillColor="#8E2418"
+        android:pathData="M0,0 L138,0 C122,36 86,44 64,74 C42,102 28,132 0,150 Z" />
+
+    <!-- Aksen Gelombang Lembut Kanan Atas & Tengah -->
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#F4DCD5"
+        android:pathData="M360,85 C312,108 282,162 302,222 C318,268 340,295 360,322 Z" />
+
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#E9B8AC"
+        android:pathData="M0,335 C35,352 48,395 28,438 C16,464 6,482 0,502 Z" />
+
+    <!-- Rangkaian Hati Kiri Atas -->
+    <path
+        android:fillAlpha="0.9"
+        android:fillColor="#E07A68"
+        android:pathData="M24,62 C21,57 14,57 12,62 C10,67 16,73 24,79 C32,73 38,67 36,62 C34,57 27,57 24,62 Z" />
+
+    <path
+        android:fillAlpha="0.78"
+        android:fillColor="#C85A48"
+        android:pathData="M14,85 C12.5,82.5 9.5,82.5 8.5,85 C7.5,87.5 10.5,90.5 14,93.5 C17.5,90.5 20.5,87.5 19.5,85 C18.5,82.5 15.5,82.5 14,85 Z" />
+
+    <path
+        android:fillAlpha="0.65"
+        android:fillColor="#D96B59"
+        android:pathData="M42,96 C40.8,94 38.5,94 37.8,96 C37,98 39.3,100.3 42,102.5 C44.7,100.3 47,98 46.2,96 C45.5,94 43.2,94 42,96 Z" />
+
+    <!-- Rangkaian Hati Kanan Atas -->
+    <path
+        android:fillAlpha="0.88"
+        android:fillColor="#E07A68"
+        android:pathData="M334,138 C331,133 324,133 322,138 C320,143 326,149 334,155 C342,149 348,143 346,138 C344,133 337,133 334,138 Z" />
+
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#C85A48"
+        android:pathData="M344,121 C342.8,119 340.5,119 339.8,121 C339,123 341.3,125.3 344,127.5 C346.7,125.3 349,123 348.2,121 C347.5,119 345.2,119 344,121 Z" />
+
+    <path
+        android:fillAlpha="0.68"
+        android:fillColor="#D96B59"
+        android:pathData="M316,162 C314.5,159.5 311.5,159.5 310.5,162 C309.5,164.5 312.5,167.5 316,170.5 C319.5,167.5 322.5,164.5 321.5,162 C320.5,159.5 317.5,159.5 316,162 Z" />
+
+    <!-- Hati Tengah Kiri & Kanan -->
+    <path
+        android:fillAlpha="0.75"
+        android:fillColor="#E07A68"
+        android:pathData="M22,425 C19.5,421 14,421 12.5,425 C11,429 16,434 22,439 C28,434 33,429 31.5,425 C30,421 24.5,421 22,425 Z" />
+
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#C85A48"
+        android:pathData="M338,448 C335.5,444 330,444 328.5,448 C327,452 332,457 338,462 C344,457 349,452 347.5,448 C346,444 340.5,444 338,448 Z" />
+
+    <!-- Rangkaian Hati Kiri Bawah -->
+    <path
+        android:fillAlpha="0.9"
+        android:fillColor="#E07A68"
+        android:pathData="M24,622 C21,617 14,617 12,622 C10,627 16,633 24,639 C32,633 38,627 36,622 C34,617 27,617 24,622 Z" />
+
+    <path
+        android:fillAlpha="0.76"
+        android:fillColor="#C85A48"
+        android:pathData="M14,601 C12.5,598.5 9.5,598.5 8.5,601 C7.5,603.5 10.5,606.5 14,609.5 C17.5,606.5 20.5,603.5 19.5,601 C18.5,598.5 15.5,598.5 14,601 Z" />
+
+    <path
+        android:fillAlpha="0.68"
+        android:fillColor="#D96B59"
+        android:pathData="M42,644 C40.8,642 38.5,642 37.8,644 C37,646 39.3,648.3 42,650.5 C44.7,648.3 47,646 46.2,644 C45.5,642 43.2,642 42,644 Z" />
+
+    <!-- Rangkaian Hati Kanan Bawah -->
+    <path
+        android:fillAlpha="0.86"
+        android:fillColor="#E07A68"
+        android:pathData="M316,628 C313,623 306,623 304,628 C302,633 308,639 316,645 C324,639 330,633 328,628 C326,623 319,623 316,628 Z" />
+
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#C85A48"
+        android:pathData="M336,608 C334.5,605.5 331.5,605.5 330.5,608 C329.5,610.5 332.5,613.5 336,616.5 C339.5,613.5 342.5,610.5 341.5,608 C340.5,605.5 337.5,605.5 336,608 Z" />
+
+    <path
+        android:fillAlpha="0.68"
+        android:fillColor="#D96B59"
+        android:pathData="M294,650 C292.8,648 290.5,648 289.8,650 C289,652 291.3,654.3 294,656.5 C296.7,654.3 299,652 298.2,650 C297.5,648 295.2,648 294,650 Z" />
+
+    <!-- Ornamen Kilau 4-Sudut Rame -->
+    <path
+        android:fillAlpha="0.78"
+        android:fillColor="#D96B59"
+        android:pathData="M56,24 L58.5,31.5 L66,34 L58.5,36.5 L56,44 L53.5,36.5 L46,34 L53.5,31.5 Z" />
+
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#D96B59"
+        android:pathData="M342,96 L344,102 L350,104 L344,106 L342,112 L340,106 L334,104 L340,102 Z" />
+
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#D96B59"
+        android:pathData="M20,255 L22.5,262.5 L30,265 L22.5,267.5 L20,275 L17.5,267.5 L10,265 L17.5,262.5 Z" />
+
+    <path
+        android:fillAlpha="0.68"
+        android:fillColor="#C85A48"
+        android:pathData="M340,285 L342,291 L348,293 L342,295 L340,301 L338,295 L332,293 L338,291 Z" />
+
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#D96B59"
+        android:pathData="M62,556 L64,562 L70,564 L64,566 L62,572 L60,566 L54,564 L60,562 Z" />
+
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#D96B59"
+        android:pathData="M286,568 L288,574 L294,576 L288,578 L286,584 L284,578 L278,576 L284,574 Z" />
+
+    <!-- Gelombang Ombak Lembut Bawah (Lapisan Belakang) -->
+    <path
+        android:fillColor="#E9B8AC"
+        android:pathData="M0,715 C75,682 145,738 225,720 C285,706 325,675 360,688 L360,800 L0,800 Z" />
+
+    <!-- Gelombang Ombak Coral Bawah (Lapisan Tengah) -->
+    <path
+        android:fillColor="#C96A58"
+        android:pathData="M0,742 C85,712 165,762 248,742 C298,730 332,710 360,722 L360,800 L0,800 Z" />
+
+    <!-- Gelombang Ombak Terakota Bawah (Lapisan Depan) -->
+    <path
+        android:fillColor="#8E2418"
+        android:pathData="M0,766 C95,745 180,782 268,765 C312,756 340,744 360,750 L360,800 L0,800 Z" />
+
+</vector>

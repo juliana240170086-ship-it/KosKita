@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0. Identitas & Navigasi Utama -->
+    <string name="app_name">KosKita</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_favorite">Favorit</string>
+    <string name="nav_bill">Booking</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- 1. Tahap Welcome, Login & Registrasi -->
+    <string name="welcome_tagline">Cari &amp; Booking Kos Dekat Kampus,\nLebih Mudah &amp; Rapi!</string>
+    <string name="welcome_brand_prefix">Kos</string>
+    <string name="welcome_brand_suffix">Kita</string>
+    <string name="welcome_hero_tagline">Cari &amp; Booking Kos Dekat Kamu,\nLebih Mudah &amp; Praktis!</string>
+    <string name="welcome_icon_search">🔍</string>
+    <string name="welcome_feat_search">Cari Kos\nFavoritmu</string>
+    <string name="welcome_icon_booking">📅</string>
+    <string name="welcome_feat_booking">Booking\nSekarang</string>
+    <string name="welcome_icon_trusted">🛡️</string>
+    <string name="welcome_feat_trusted">Aman &amp;\nTerpercaya</string>
+    <string name="welcome_icon_support">🎧</string>
+    <string name="welcome_feat_support">Layanan\nResponsif</string>
+    <string name="welcome_handwriting_caption">Untuk Semua Orang\ndi Seluruh Indonesia  ♡</string>
+    <string name="welcome_btn_start_now">Mulai Sekarang    →</string>
+    <string name="btn_start_now">Mulai Sekarang  →</string>
+    <string name="already_have_account">Sudah punya akun? </string>
+    <string name="link_login">Masuk</string>
+    <string name="no_account_yet">Belum punya akun? </string>
+    <string name="link_register">Daftar</string>
+
+    <string name="login_subtitle">Selamat datang kembali!</string>
+    <string name="register_subtitle">Daftar akun untuk mulai cari kos impianmu</string>
+    <string name="hint_full_name">Nama Lengkap</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_email_only">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Ingat saya</string>
+    <string name="forgot_password">Lupa password?</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+
+    <string name="err_empty_name">Nama lengkap wajib diisi</string>
+    <string name="err_empty_email">Email wajib diisi</string>
+    <string name="err_invalid_email">Format email tidak valid</string>
+    <string name="err_empty_password">Password wajib diisi</string>
+    <string name="err_short_password">Password minimal 6 karakter</string>
+    <string name="err_user_not_found">Email tidak terdaftar. Silakan periksa kembali.</string>
+    <string name="err_wrong_password">Password salah. Silakan periksa kembali.</string>
+    <string name="err_email_already_in_use">Email sudah terdaftar. Silakan langsung Masuk.</string>
+    <string name="err_login_failed">Login gagal: %1$s</string>
+    <string name="err_register_failed">Registrasi gagal: %1$s</string>
+    <string name="err_reset_password_failed">Gagal mengirim reset password: %1$s</string>
+    <string name="msg_login_success">Berhasil masuk!</string>
+    <string name="msg_register_success">Akun berhasil dibuat!</string>
+    <string name="msg_reset_password_sent">Link reset password dikirim ke %1$s</string>
+    <string name="msg_login_required">Silakan login terlebih dahulu.</string>
+    <string name="msg_session_expired">Sesi Akun Belum Aktif</string>
+    <string name="msg_session_expired_desc">Silakan login ulang untuk melanjutkan.</string>
+
+    <!-- 2. Tahap Beranda (Home) -->
+    <string name="greeting_default">Halo, Juli! 👋</string>
+    <string name="home_subtitle">Mau cari kos seperti apa hari ini?</string>
+    <string name="home_top_wave_desc">Latar Atas KosKita</string>
+    <string name="home_header_tagline">Cari Kos, Lebih Mudah Dekat Kampus!</string>
+    <string name="theme_light_desc">Mode Terang</string>
+    <string name="theme_dark_desc">Mode Gelap</string>
+    <string name="home_house_illust_desc">Ilustrasi Rumah KosKita</string>
+    <string name="search_hint_home">Cari nama kos, lokasi, atau tipe kos…</string>
+    <string name="home_filter_kos_desc">Filter Kos</string>
+    <string name="banner_title">Booking Kos Dekat Kampus\nTanpa Ribet!</string>
+    <string name="banner_subtitle">Lihat pilihan kos sekarang</string>
+    <string name="home_hero_banner_sub">Temukan kos impianmu sekarang juga~</string>
+    <string name="home_btn_see_now">Lihat Sekarang →</string>
+    <string name="section_category">Kategori</string>
+    <string name="see_all">Lihat Semua &gt;</string>
+    <string name="cat_near_campus">Kos\nDekat Kampus</string>
+    <string name="cat_putri">Kos\nPutri</string>
+    <string name="cat_putra">Kos\nPutra</string>
+    <string name="cat_exclusive">Kos\nEksklusif</string>
+    <string name="home_cat_nearest_desc">Kos Terdekat</string>
+    <string name="home_cat_nearest">Kos\nTerdekat</string>
+    <string name="section_nearest_campus">Pilih Kos Ternyaman Anda</string>
+    <string name="home_section_favorite_kos">Pilihan Kos Terfavorit 🔥</string>
+    <string name="empty_data_home">Belum ada data kos.\nTekan + untuk menambahkan kos baru.</string>
+    <string name="btn_explore_kos">Jelajahi Kos</string>
+    <string name="label_saved_count">%1$d Tersimpan</string>
+    <string name="status_available">Tersedia</string>
+    <string name="home_promo_icon_desc">Promo</string>
+    <string name="home_promo_bottom_title">Ada promo menarik bulan ini!</string>
+    <string name="home_promo_bottom_desc">Diskon hingga 20% untuk pemesanan kos tertentu 🎉</string>
+    <string name="home_btn_check_promo">Cek Promo →</string>
+    <string name="home_cat_all">Semua</string>
+    <string name="home_cat_putri">Putri</string>
+    <string name="home_cat_putra">Putra</string>
+    <string name="home_cat_eksklusif">Eksklusif</string>
+    <string name="home_promo_max_price" formatted="false">650000</string>
+    <string name="home_card_default_rating" formatted="false">4.7</string>
+    <string name="home_notif_badge_tag" formatted="false">tv_home_notif_badge</string>
+
+    <!-- 3. Tahap Pencarian, Filter & Favorit -->
+    <string name="title_search_tab">Cari &amp; Filter Kos</string>
+    <string name="hint_search_query">Ketik nama kos, alamat, atau fasilitas…</string>
+    <string name="empty_search">Tidak ada kos yang cocok dengan pencarianmu.</string>
+    <string name="search_header_bg_desc">Latar Header Cari Kos</string>
+    <string name="search_hero_tag_title">Nyaman &amp; Strategis</string>
+    <string name="search_hero_tag_subtitle">Pilihan kos bersih dekat kampus</string>
+    <string name="search_house_illust_desc">Ilustrasi Kos</string>
+    <string name="search_header_subtitle">Temukan kos terbaik sesuai kebutuhanmu ♡</string>
+    <string name="search_btn_map">Peta</string>
+    <string name="search_query_hint">Cari nama kos, alamat, atau dekat kampus...</string>
+    <string name="search_filter_settings_desc">Pengaturan Filter</string>
+    <string name="search_label_filter">Filter</string>
+    <string name="search_btn_reset">Reset</string>
+    <string name="search_reset_filter_desc">Reset Filter</string>
+    <string name="search_filter_price">Harga ⌄</string>
+    <string name="search_filter_rating">★ Rating ⌄</string>
+    <string name="search_filter_facility">Fasilitas ⌄</string>
+    <string name="search_filter_distance">Jarak ⌄</string>
+    <string name="search_empty_result">Belum ada kos yang cocok dengan filter yang dipilih.</string>
+    <string name="search_map_banner_text">Masih bingung? Gunakan Peta untuk melihat kos terdekat!</string>
+    <string name="search_btn_see_in_map">Lihat di Peta &gt;</string>
+    <string name="search_chip_all">Semua</string>
+    <string name="search_chip_putri">Putri</string>
+    <string name="search_chip_putra">Putra</string>
+    <string name="search_chip_eksklusif">Eksklusif</string>
+    <string name="search_price_tier_1" formatted="false">500000</string>
+    <string name="search_price_tier_2" formatted="false">750000</string>
+    <string name="search_price_tier_3" formatted="false">1000000</string>
+    <string name="search_rating_tier_1" formatted="false">4.5</string>
+    <string name="search_rating_tier_2" formatted="false">4.7</string>
+
+    <string name="title_favorite_tab">Kos Favorit Saya</string>
+    <string name="empty_favorite">Belum ada kos favorit.\nTekan ikon bintang pada kartu kos untuk menyimpannya.</string>
+    <string name="fav_subtitle_compare">Bandingkan harga, rating &amp; fasilitas kos pilihanmu</string>
+    <string name="fav_default_saved_zero">0 Tersimpan</string>
+    <string name="fav_banner_title">Pilihan Terbaikmu Tersimpan</string>
+    <string name="fav_banner_desc">Bandingkan harga terendah &amp; booking langsung.</string>
+    <string name="fav_stat_cheapest_label_upper">HARGA TERMURAH</string>
+    <string name="fav_stat_top_rating_label_upper">RATING TERTINGGI</string>
+    <string name="fav_sort_all">Semua</string>
+    <string name="fav_sort_cheapest">Termurah</string>
+    <string name="fav_sort_rating">Rating ★</string>
+    <string name="fav_btn_add_more">+ Tambah Kos Favorit Lainnya</string>
+    <string name="fav_empty_title">Belum Ada Kos Favorit</string>
+    <string name="fav_empty_desc">Simpan kos incaranmu agar lebih mudah membandingkan harga sewa, tipe kamar, dan jarak ke kampus.</string>
+    <string name="fav_guide_1_desc_icon">Bintang</string>
+    <string name="fav_guide_1_title">1. Tandai dengan Ikon Bintang</string>
+    <string name="fav_guide_1_desc">Tekan ikon ★ di kartu kos atau halaman detail kos.</string>
+    <string name="fav_guide_2_desc_icon">Bandingkan</string>
+    <string name="fav_guide_2_title">2. Bandingkan Fasilitas &amp; Jarak</string>
+    <string name="fav_guide_2_desc">Cek perbedaan Kamar A, B, C dan fasilitas tiap kos.</string>
+    <string name="fav_guide_3_title">3. Booking Langsung Tanpa Ribet</string>
+    <string name="fav_guide_3_desc">Pilih durasi sewa 1, 3, atau 6 bulan kapan pun siap.</string>
+    <string name="fav_btn_explore_now">Jelajahi Kos Sekarang  →</string>
+    <string name="fav_btn_search_filter">Cari Berdasarkan Filter &amp; Harga</string>
+    <string name="favorite_default_highest_rating" formatted="false">4.8</string>
+    <string name="favorite_highest_rating_format">★ %1$s</string>
+
+    <!-- 4. Tahap Detail Kos -->
+    <string name="title_detail_kos">Detail Kos</string>
+    <string name="loading_detail_kos">Memuat detail kos...</string>
+    <string name="detail_photo_counter_default">1/5</string>
+    <string name="detail_check_map_hint">Cek titik lokasi di Map</string>
+    <string name="detail_address_prefix">Alamat: %1$s</string>
+    <string name="detail_rating_format">%1$s (%2$d ulasan)</string>
+    <string name="price_per_month_suffix">/bulan</string>
+    <string name="unit_per_month">/bulan</string>
+    <string name="label_description">Deskripsi</string>
+    <string name="detail_default_desc">Kos nyaman dengan lokasi strategis, fasilitas lengkap (%1$s), cocok untuk mahasiswa.</string>
+    <string name="read_more_desc">Baca Selengkapnya ∨</string>
+    <string name="read_less_desc">Sembunyikan ∧</string>
+    <string name="btn_edit_kos">Edit</string>
+    <string name="btn_delete_kos">Hapus</string>
+    <string name="btn_check_location_map">Cek Lokasi di Map</string>
+    <string name="btn_chat_owner">Chat Pemilik</string>
+    <string name="btn_book_now">Ajukan Booking Kos</string>
+    <string name="btn_book_now_short">Booking Sekarang</string>
+    <string name="dialog_owner_phone_title">Nomor Pemilik Kos</string>
+    <string name="dialog_owner_phone_msg">No. Pemilik: %1$s\n\n(Nomor sudah disalin ke papan klip)</string>
+    <string name="msg_owner_phone_missing">Nomor pemilik kos belum tersedia.</string>
+    <string name="dialog_delete_kos_title">Hapus Data Kos</string>
+    <string name="dialog_delete_kos_msg">Yakin ingin menghapus %1$s?</string>
+    <string name="msg_kos_deleted">Data kos berhasil dihapus</string>
+    <string name="err_detail_not_owner_edit">Hanya pengguna yang meng-upload kos ini yang dapat mengedit.</string>
+    <string name="err_detail_not_owner_delete">Hanya pengguna yang meng-upload kos ini yang dapat menghapus.</string>
+    <string name="err_detail_missing_title">Data Kos Tidak Ditemukan</string>
+    <string name="err_detail_missing_desc">Referensi data kos tidak tersedia. Silakan kembali dan pilih kos lagi.</string>
+    <string name="err_detail_unavailable_title">Kos Tidak Tersedia</string>
+    <string name="err_detail_unavailable_desc">Data kos ini mungkin sudah dihapus atau belum tersedia.</string>
+    <string name="err_detail_format_title">Format Data Kos Kosong</string>
+    <string name="err_detail_format_desc">Rincian data kos belum lengkap untuk ditampilkan.</string>
+    <string name="detail_fallback_facilities">Wi-Fi, Kasur, Lemari</string>
+
+    <!-- 5. Tahap Form Tambah & Edit Kos -->
+    <string name="title_add_kos">Tambah Data Kos</string>
+    <string name="title_edit_kos">Edit Data Kos</string>
+    <string name="loading_form_fetch">Memuat data kos terbaru...</string>
+    <string name="loading_form_create">Menyimpan data kos baru...</string>
+    <string name="loading_form_update">Menyimpan perubahan kos...</string>
+
+    <string name="hint_kos_name">Nama Kos (mis. Kos Mawar Indah)</string>
+    <string name="label_kos_type">Tipe Kos</string>
+    <string name="kos_type_putri">Kos Putri</string>
+    <string name="kos_type_putra">Kos Putra</string>
+    <string name="kos_type_eksklusif">Kos Eksklusif</string>
+    <string name="hint_distance">Jarak ke Kampus (mis. 300 m dari Unimal)</string>
+    <string name="hint_price_month">Harga Sewa per Bulan (Rp)</string>
+    <string name="hint_address">Alamat Lengkap Kos</string>
+    <string name="hint_location_landmark_map">Titik Lokasi / Patokan Map (Ketuk ikon peta)</string>
+    <string name="content_desc_open_maps">Buka Google Maps</string>
+    <string name="hint_owner_whatsapp">Nomor WhatsApp Pemilik Kos (mis. 081234567890)</string>
+    <string name="hint_facilities">Fasilitas (mis. Wi-Fi, Kasur, KM Dalam)</string>
+    <string name="default_facilities_placeholder">Wi-Fi, Kasur, Lemari, Kamar Mandi Dalam</string>
+    <string name="hint_description">Deskripsi Kos</string>
+
+    <string name="btn_pick_gallery">Pilih Galeri</string>
+    <string name="btn_choose_gallery">Pilih dari Galeri</string>
+    <string name="btn_take_camera">Ambil Foto</string>
+    <string name="btn_add_kos">Tambah Kos</string>
+    <string name="btn_save_kos">Simpan Kos</string>
+    <string name="btn_update_kos">Simpan Perubahan</string>
+
+    <string name="err_form_kos_name">Nama kos wajib diisi</string>
+    <string name="err_form_price">Harga sewa per bulan wajib diisi</string>
+    <string name="err_form_address">Alamat kos wajib diisi</string>
+    <string name="err_form_owner_phone">Nomor WhatsApp pemilik kos wajib diisi dengan benar</string>
+    <string name="err_form_not_owner">Kos ini di-upload pengguna lain sehingga tidak dapat diedit.</string>
+    <string name="err_form_not_owner_save">Hanya pemilik yang meng-upload kos ini yang dapat menyimpan perubahan.</string>
+    <string name="err_not_owner_edit">Hanya pemilik kos yang dapat mengubah data kamar.</string>
+    <string name="err_photo_load_failed">Foto gagal dimuat. Silakan coba lagi.</string>
+    <string name="err_form_gallery_empty_title">Foto Kosong atau Tidak Valid</string>
+    <string name="err_form_gallery_empty_desc">Gambar yang dipilih kosong. Silakan pilih foto lain dari galeri.</string>
+    <string name="err_form_gallery_fail">Foto dari galeri tidak dapat diproses. Silakan coba lagi.</string>
+    <string name="err_form_doc_missing_title">Data Kos Tidak Ditemukan</string>
+    <string name="err_form_doc_missing_desc">Dokumen kos di server kosong atau sudah dihapus.</string>
+    <string name="err_form_save_offline">Koneksi internet mati. Isian form tidak terhapus, silakan nyalakan jaringan lalu tekan Coba Lagi.</string>
+    <string name="err_form_save_timeout">Pengiriman data tertahan karena jaringan mati atau tidak stabil. Isian form tetap aman, tekan Coba Lagi.</string>
+    <string name="err_form_save_failed">Gagal menyimpan data kos. Isian form tidak terhapus, silakan periksa jaringan lalu tekan Coba Lagi.</string>
+    <string name="msg_form_added">Data kos berhasil ditambahkan!</string>
+    <string name="msg_form_updated">Perubahan kos berhasil disimpan!</string>
+    <string name="msg_location_denied">Izin lokasi ditolak. Kamu tetap bisa mengetik lokasi atau membuka Map manual.</string>
+    <string name="msg_gps_unavailable">Lokasi GPS belum terbaca. Pastikan GPS aktif atau ketik alamat lalu buka Map.</string>
+    <string name="msg_map_unavailable">Aplikasi peta tidak tersedia.</string>
+
+    <string name="form_default_rating" formatted="false">4.8</string>
+    <string name="form_default_review_count" formatted="false">25</string>
+    <string name="form_data_url_jpeg_prefix" formatted="false">data:image/jpeg;base64,</string>
+    <string name="form_regex_digits_only" formatted="false">[^0-9]</string>
+    <string name="form_coord_lat_lng_format">%.5f, %.5f</string>
+
+    <!-- 6. Tahap Booking, Laporan Harian & Tagihan Kos -->
+    <string name="title_booking_kos">Booking Kos</string>
+    <string name="label_choose_room_type">Pilih Tipe Kamar</string>
+    <string name="btn_add_room_type">+ Tambah Tipe Kamar</string>
+    <string name="label_room_facility_detail">Detail Fasilitas Kamar</string>
+    <string name="label_rental_duration">Durasi Sewa</string>
+    <string name="duration_1_month">1 Bulan</string>
+    <string name="duration_3_months">3 Bulan</string>
+    <string name="duration_6_months">6 Bulan</string>
+    <string name="label_total_payment">Total Pembayaran</string>
+    <string name="btn_continue_payment">Lanjutkan Pembayaran</string>
+
+    <string name="title_report_tab">Laporan Booking Kos</string>
+    <string name="title_daily_tab">Lapor Fasilitas &amp; Tagihan Kos</string>
+    <string name="subtitle_daily_tab">Kelola laporan kerusakan, pengeluaran, &amp; pengingat bayar kos</string>
+    <string name="loading_daily_records">Memuat catatan &amp; aktivitas kos...</string>
+    <string name="empty_daily_tab">Belum ada laporan fasilitas atau jadwal tagihan.\nTekan tombol di atas untuk mencatat.</string>
+    <string name="btn_add_daily_note">+ Tambah Laporan / Tagihan Kos</string>
+
+    <string name="report_zero_records">0 Catatan</string>
+    <string name="report_banner_illust_desc">Ilustrasi Kos Booking</string>
+    <string name="report_banner_title">Kelola booking kos\ndengan mudah!</string>
+    <string name="report_banner_subtitle">Pantau tagihan &amp; status kamar ♡</string>
+    <string name="report_total_bill_label">Total Tagihan</string>
+    <string name="report_paid_label">Lunas</string>
+    <string name="report_zero_items">0 Item</string>
+    <string name="report_pending_label">Menunggu</string>
+    <string name="report_booking_people_desc">Orang Booking</string>
+    <string name="report_total_booking_people_label">Total Orang Booking Kos</string>
+    <string name="report_zero_people">0 Orang</string>
+    <string name="report_btn_add_record">+ Tambah Laporan / Tagihan Kos</string>
+    <string name="report_filter_my_booking">Booking Saya</string>
+    <string name="report_filter_facility">Laporan Fasilitas</string>
+    <string name="report_filter_expense_bill">Pengeluaran &amp; Tagihan</string>
+    <string name="report_empty_records">Belum ada catatan booking atau tagihan kos.</string>
+    <string name="record_btn_mark_done">✓ Tandai Selesai</string>
+
+    <string name="pay_sheet_title">Konfirmasi Pembayaran</string>
+    <string name="pay_sheet_total_label_upper">TOTAL TAGIHAN SEWA</string>
+    <string name="pay_sheet_choose_method">Pilih Metode Pembayaran</string>
+    <string name="payment_bank">Transfer Bank</string>
+    <string name="pay_method_bank_sub">BSI • BRI • Mandiri • BCA (Otomatis)</string>
+    <string name="payment_ewallet">E-Wallet</string>
+    <string name="pay_method_ewallet_qris">E-Wallet &amp; QRIS</string>
+    <string name="pay_method_ewallet_sub">DANA • GoPay • OVO • ShopeePay</string>
+    <string name="payment_cash">Tunai / Bayar di Tempat</string>
+    <string name="pay_method_cash_title">Bayar Langsung di Tempat</string>
+    <string name="pay_method_cash_sub">Tunai (Cash) ke Pemilik Kos saat Check-in</string>
+    <string name="content_desc_selected">Dipilih</string>
+    <string name="pay_sheet_submit_default">Bayar &amp; Simpan</string>
+
+    <string name="title_incoming_bookings">Daftar Orang Booking Kos Saya</string>
+    <string name="empty_incoming_bookings_title">Belum Ada Orang yang Booking Kosmu</string>
+    <string name="empty_incoming_bookings_desc">Saat penyewa menekan tombol booking pada kos milikmu, akun penyewa, detail kamar, dan nominalnya akan muncul di sini.</string>
+    <string name="btn_close_booking_list">Tutup Daftar Booking</string>
+
+    <string name="title_add_record_sheet">Tambah Laporan &amp; Tagihan Kos</string>
+    <string name="subtitle_add_record_sheet">Catat kerusakan fasilitas, tagihan bulanan, atau pengeluaran harian</string>
+    <string name="label_select_kos">Pilih Nama Kos</string>
+    <string name="label_record_category">Kategori Catatan</string>
+    <string name="hint_record_title">Judul (mis. Kamar A / Keran Bocor / Token Listrik)</string>
+    <string name="hint_record_amount">Nominal Biaya Rp (opsional)</string>
+    <string name="hint_record_due_date">Tgl &amp; Jam Bayar (mis. 15 Des 2026, 19:30)</string>
+    <string name="btn_save_record">Simpan Catatan Kos</string>
+    <string name="err_record_title_required">Judul wajib diisi</string>
+    <string name="msg_record_saved">Catatan berhasil disimpan!</string>
+    <string name="msg_record_updated">Catatan berhasil diperbarui</string>
+    <string name="dialog_delete_record_title">Hapus Catatan</string>
+    <string name="dialog_delete_record_msg">Yakin ingin menghapus %1$s?</string>
+
+    <string name="room_status_booked_label">Sudah Dipesan (Kosong)</string>
+    <string name="room_status_booked_subtitle">Tidak tersedia (sudah dibooking)</string>
+    <string name="room_err_already_booked_select_other">Kamar ini sudah dipesan orang lain, silakan pilih kamar lain.</string>
+    <string name="room_err_just_booked">%1$s baru saja dipesan orang lain.</string>
+    <string name="room_all_booked_title">Semua kamar di %1$s sudah dipesan</string>
+    <string name="room_all_booked_desc">Silakan pilih kos lain atau tunggu kamar tersedia kembali.</string>
+    <string name="booking_btn_cancel">Batalkan Booking</string>
+    <string name="booking_dialog_cancel_title">Batalkan Booking Kamar</string>
+    <string name="booking_dialog_cancel_msg">Yakin ingin membatalkan booking %1$s di %2$s? Kamar akan tersedia kembali untuk orang lain.</string>
+    <string name="booking_msg_cancelled">Booking %1$s berhasil dibatalkan. Kamar kini kosong kembali.</string>
+    <string name="booking_err_cancel_failed">Gagal membatalkan booking. Silakan coba lagi.</string>
+
+    <string name="booking_default_kos_name">Kos Mawar Indah</string>
+    <string name="booking_default_room_a">Kamar A</string>
+    <string name="booking_default_room_b">Kamar B</string>
+    <string name="booking_default_room_c">Kamar C</string>
+    <string name="booking_room_prefix_format">Kamar %1$s</string>
+    <string name="booking_status_cancelled">Dibatalkan</string>
+    <string name="booking_status_waiting">Menunggu</string>
+    <string name="booking_record_type_rent">Booking &amp; Tagihan Sewa</string>
+    <string name="booking_record_title_format">Booking %1$s (%2$d) • %3$s</string>
+    <string name="booking_due_meta_format">%1$d • %2$s</string>
+    <string name="booking_notif_title_format">%1$s • %2$s</string>
+    <string name="booking_notif_msg_format">%1$s • %2$s</string>
+    <string name="booking_sheet_subtitle_format">%1$s • %2$s (%3$d)</string>
+    <string name="booking_sheet_submit_format">%1$s • %2$s</string>
+    <string name="booking_room_booked_format">%1$s • %2$s</string>
+    <string name="booking_action_sep_cancel_format">• %1$s</string>
+
+    <string name="activity_default_kos_name">Kos Mawar Indah</string>
+    <string name="activity_default_room_name">Kamar A</string>
+    <string name="record_type_booking">Booking &amp; Tagihan Sewa</string>
+    <string name="record_type_facility">Laporan Fasilitas</string>
+    <string name="record_type_expense">Pengeluaran Harian</string>
+    <string name="record_type_bill_reminder">Pengingat Tagihan</string>
+    <string name="record_status_paid">Selesai / Lunas</string>
+    <string name="record_status_pending">Menunggu</string>
+    <string name="activity_default_amount" formatted="false">600000</string>
+    <string name="activity_zero_currency">Rp0</string>
+    <string name="activity_bell_emoji">🔔</string>
+
+    <string name="daily_record_default_kos_name">Kos Mawar Indah</string>
+    <string name="daily_record_default_type">Laporan Fasilitas</string>
+    <string name="daily_record_default_status">Menunggu</string>
+
+    <!-- 7. Tahap Pengingat Pembayaran & Notifikasi -->
+    <string name="title_payment_reminder">Pengingat Pembayaran</string>
+    <string name="reminder_header_bg_desc">Latar Header Pengingat Pembayaran</string>
+    <string name="reminder_header_subtitle">Atur jadwal jatuh tempo &amp; notifikasi pembayaran kos</string>
+    <string name="reminder_test_notif_desc">Uji Notifikasi</string>
+    <string name="reminder_warning_icon_desc">Peringatan Jadwal</string>
+    <string name="reminder_banner_title">Pantau Jatuh Tempo Tepat Waktu</string>
+    <string name="reminder_banner_desc">Aktifkan pengingat tanggal dan jam agar pembayaran kos tidak terlewat.</string>
+    <string name="reminder_kos_photo_desc">Foto Kos</string>
+    <string name="badge_active_kos">Kos Aktif</string>
+    <string name="placeholder_room_badge">Kamar A</string>
+    <string name="label_due_date">Jatuh Tempo</string>
+    <string name="placeholder_due_date">15 Des 2026</string>
+    <string name="placeholder_days_left">9 hari lagi</string>
+    <string name="label_monthly_bill">Tagihan Bulan Ini</string>
+    <string name="btn_detail_and_pay">Lihat Detail &amp; Bayar</string>
+    <string name="action_pay_now_title">Bayar Sekarang</string>
+    <string name="action_pay_now_sub">Transfer / E-Wallet</string>
+    <string name="action_payment_history_title">Riwayat Pembayaran</string>
+    <string name="action_payment_history_sub">Lihat Bukti Bayar</string>
+    <string name="action_set_date_sub">Atur Jatuh Tempo</string>
+    <string name="label_countdown_payment">Sisa Waktu Pembayaran</string>
+    <string name="countdown_zero_two_digits">00</string>
+    <string name="countdown_colon">:</string>
+    <string name="unit_days">Hari</string>
+    <string name="unit_hours">Jam</string>
+    <string name="unit_minutes">Menit</string>
+    <string name="countdown_caption_pay_soon">Segera lunasi sebelum jatuh tempo</string>
+    <string name="reminder_tips_title">Tips Pembayaran Tepat Waktu</string>
+    <string name="reminder_tips_desc">Simpan bukti transfer dan konfirmasi status lunas setelah membayar.</string>
+    <string name="loading_payment_reminder">Memuat daftar pengingat booking...</string>
+    <string name="empty_reminder_title">Belum Ada Pengingat Booking</string>
+    <string name="empty_reminder_desc">Belum ada data orang yang booking kos untuk diatur pengingat pembayarannya.</string>
+    <string name="status_paid">✓ Selesai / Lunas</string>
+    <string name="status_waiting_payment">🕒 Menunggu Pembayaran</string>
+    <string name="btn_set_date">Atur Tanggal</string>
+    <string name="btn_set_time">Atur Jam</string>
+    <string name="btn_disable_reminder">Nonaktifkan Pengingat</string>
+    <string name="btn_enable_reminder">Aktifkan Pengingat</string>
+    <string name="btn_cancel_paid">Batalkan Status Lunas</string>
+    <string name="btn_mark_paid">Tandai Sudah Dibayar</string>
+    <string name="btn_view_detail_kos">Lihat Detail Kos</string>
+    <string name="btn_view_payment_reminder">🔔 Lihat Pengingat Pembayaran</string>
+    <string name="btn_open_payment_reminder">Buka Pengingat Pembayaran</string>
+
+    <string name="notif_channel_name">Pengingat Jatuh Tempo Kos</string>
+    <string name="notif_channel_desc">Notifikasi dengan sentakan saat jadwal bayar kos sudah jatuh tempo</string>
+    <string name="notif_due_default_title">⏰ Jadwal Bayar Kos Jatuh Tempo!</string>
+    <string name="notif_due_default_body">%1$s • %2$s (%3$s) sudah jatuh tempo pada %4$s.</string>
+    <string name="toast_new_notification">🔔 %1$s</string>
+    <string name="time_just_now">Baru saja</string>
+
+    <string name="label_notif_inbox">Daftar Notifikasi Masuk (%1$d)</string>
+    <string name="title_notif_inbox">Daftar Notifikasi Masuk</string>
+    <string name="inbox_sheet_title">Daftar Notifikasi Masuk</string>
+    <string name="inbox_sheet_count">%1$d Notifikasi</string>
+    <string name="empty_notif_title">Belum Ada Notifikasi Masuk</string>
+    <string name="empty_notif_desc">Kosong dulu. Notifikasi baru akan muncul setelah jadwal diatur dan waktunya tiba.</string>
+    <string name="inbox_empty_title">Belum Ada Notifikasi Masuk</string>
+    <string name="inbox_empty_desc">Kosong dulu. Notifikasi baru akan muncul setelah jadwal diatur dan waktunya tiba.</string>
+    <string name="btn_clear_all_notif">🗑 Hapus Semua Notifikasi</string>
+    <string name="btn_clear_all_notifications">🗑 Hapus Semua Notifikasi</string>
+    <string name="btn_delete_item">🗑 Hapus</string>
+    <string name="msg_all_notifications_cleared">Semua notifikasi dihapus</string>
+    <string name="msg_notification_deleted">Notifikasi dihapus</string>
+
+    <string name="notification_default_type" formatted="false">INFO</string>
+    <string name="notification_firestore_collection" formatted="false">kos_notifications</string>
+    <string name="extra_kos_name" formatted="false">KOS_NAME</string>
+    <string name="extra_room_name" formatted="false">ROOM_NAME</string>
+    <string name="extra_due_date" formatted="false">DUE_DATE</string>
+    <string name="extra_amount" formatted="false">AMOUNT</string>
+    <string name="notif_type_booking_cancel" formatted="false">BOOKING_CANCEL</string>
+    <string name="notif_type_booking_new" formatted="false">BOOKING_NEW</string>
+    <string name="notif_type_payment_due" formatted="false">PAYMENT_DUE</string>
+    <string name="reminder_col_kos_listings" formatted="false">kos_listings</string>
+    <string name="reminder_col_daily_records" formatted="false">kos_daily_records</string>
+    <string name="reminder_field_record_type" formatted="false">recordType</string>
+    <string name="reminder_field_due_date" formatted="false">dueDate</string>
+    <string name="reminder_field_reminder_time" formatted="false">reminderTime</string>
+    <string name="reminder_field_reminder_enabled" formatted="false">reminderEnabled</string>
+    <string name="reminder_field_status" formatted="false">status</string>
+    <string name="reminder_type_booking">Booking &amp; Tagihan Sewa</string>
+    <string name="reminder_status_paid">Selesai / Lunas</string>
+    <string name="reminder_status_pending">Menunggu</string>
+    <string name="reminder_time_format" formatted="false">%02d:%02d</string>
+    <string name="extra_doc_id" formatted="false">DOC_ID</string>
+
+    <!-- 8. Tahap Profil & Kelola Kos -->
+    <string name="title_profile_tab">Profil &amp; Kelola Kos</string>
+    <string name="title_edit_profile">Edit Profil</string>
+    <string name="profile_header_bg_desc">Latar Header Profil</string>
+    <string name="profile_header_subtitle">Kelola akun dan data kos milikmu di sini ✨</string>
+    <string name="profile_theme_settings_desc">Pengaturan Tema</string>
+    <string name="profile_avatar_desc">Foto Profil</string>
+    <string name="icon_edit_pencil">✎</string>
+    <string name="default_user_name">Pengguna</string>
+    <string name="profile_owner_badge">👑 Pemilik Kos</string>
+    <string name="profile_btn_edit_profile">Edit Profil  &gt;</string>
+    <string name="profile_stat_my_kos">Kos Saya</string>
+    <string name="profile_stat_favorite">Favorit</string>
+    <string name="profile_stat_activity">Aktivitas</string>
+    <string name="profile_section_quick_access">▎ Akses Cepat</string>
+    <string name="profile_quick_add_kos_desc">Tambah Kos</string>
+    <string name="profile_quick_add_kos">Tambah\nKos</string>
+    <string name="profile_quick_upload_photo_desc">Upload Foto</string>
+    <string name="profile_quick_upload_photo">Upload\nFoto</string>
+    <string name="profile_quick_booking_history_desc">Riwayat Booking</string>
+    <string name="profile_quick_booking_history">Riwayat\nBooking</string>
+    <string name="profile_quick_help">Bantuan</string>
+    <string name="profile_section_my_uploaded_kos">▎ Kos yang Saya Upload</string>
+    <string name="profile_zero_kos_badge">0 Kos  &gt;</string>
+    <string name="profile_empty_my_kos_title">Belum Ada Kos yang Diupload</string>
+    <string name="profile_empty_my_kos_desc">Ketuk tombol Tambah Kos di atas untuk mulai mendaftarkan kos milikmu.</string>
+    <string name="profile_logout_warning_desc">Peringatan Keluar</string>
+    <string name="profile_logout_title">Keluar Akun (Logout)</string>
+    <string name="profile_logout_desc">Pastikan kamu sudah menyimpan perubahan sebelum keluar.</string>
+    <string name="profile_btn_logout">⎋ Logout</string>
+    <string name="section_my_kos">Kos yang Saya Upload</string>
+    <string name="empty_my_kos">Kamu belum mengupload listing kos.</string>
+    <string name="badge_kos_count">%1$d Kos  &gt;</string>
+    <string name="msg_profile_saved">Profil &amp; foto tersimpan</string>
+    <string name="msg_profile_updated">Profil diperbarui</string>
+    <string name="msg_theme_dark">Tema aktif: Mode Gelap</string>
+    <string name="msg_theme_light">Tema aktif: Mode Terang</string>
+    <string name="dialog_help_title">Bantuan KosKita</string>
+    <string name="dialog_help_message">• Tambah Kos: daftarkan kos &amp; fasilitas baru.\n• Jadwal Kamar: pemilik kos dapat mengatur tanggal jatuh tempo per kamar.\n• Booking &amp; Tagihan: pantau status pembayaran &amp; notifikasi jatuh tempo.</string>
+    <string name="btn_open_maps_profile">Lihat Peta Kos Sekitar Kampus</string>
+    <string name="btn_logout_profile">Keluar Akun (Logout)</string>
+    <string name="profile_default_rating" formatted="false">4.8</string>
+    <string name="profile_default_review_count" formatted="false">25</string>
+    <string name="icon_heart_outline">♡</string>
+
+    <string name="profile_col_users" formatted="false">users</string>
+    <string name="profile_col_kos_listings" formatted="false">kos_listings</string>
+    <string name="profile_col_daily_records" formatted="false">kos_daily_records</string>
+    <string name="profile_subcol_favorites" formatted="false">favorites</string>
+    <string name="profile_field_owner_id" formatted="false">ownerId</string>
+    <string name="profile_field_user_id" formatted="false">userId</string>
+    <string name="profile_field_full_name" formatted="false">fullName</string>
+    <string name="profile_field_name" formatted="false">name</string>
+    <string name="profile_field_avatar_base64" formatted="false">avatarBase64</string>
+    <string name="profile_field_photo_url" formatted="false">photoUrl</string>
+    <string name="profile_field_avatar_url" formatted="false">avatarUrl</string>
+    <string name="profile_field_kos_id" formatted="false">kosId</string>
+    <string name="profile_field_saved_at" formatted="false">savedAt</string>
+    <string name="profile_base64_prefix" formatted="false">base64,</string>
+    <string name="profile_mime_image_all" formatted="false">image/*</string>
+    <string name="profile_rating_decimal_format" formatted="false">%.1f</string>
+
+    <string name="register_default_kos_name">Kos Mawar Indah</string>
+    <string name="register_default_room_number">Kamar A</string>
+    <string name="register_col_users" formatted="false">users</string>
+    <string name="register_field_uid" formatted="false">uid</string>
+    <string name="register_field_name" formatted="false">name</string>
+    <string name="register_field_email" formatted="false">email</string>
+    <string name="register_field_kos_name" formatted="false">kosName</string>
+    <string name="register_field_room_number" formatted="false">roomNumber</string>
+    <string name="register_err_token_already_in_use" formatted="false">already in use</string>
+    <string name="register_err_token_network" formatted="false">network</string>
+
+    <!-- 9. Status Umum, Jaringan & Aksi Global -->
+    <string name="default_rating_value">4.8 (120 ulasan)</string>
+    <string name="default_zero_rupiah">Rp0</string>
+    <string name="default_zero_count" formatted="false">0</string>
+    <string name="chevron_right">&gt;</string>
+    <string name="icon_heart_filled">♥</string>
+    <string name="err_network_title">Tolong periksa jaringan anda</string>
+    <string name="err_network_offline_detail">Tidak ada koneksi internet. Nyalakan jaringan lalu tekan Coba Lagi.</string>
+    <string name="err_network_timeout_detail">Koneksi lambat atau terputus. Silakan periksa jaringan lalu tekan Coba Lagi.</string>
+    <string name="btn_retry">↻ Coba Lagi</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_confirm_delete">Hapus</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_back">Kembali</string>
+    <string name="loading_default">Memuat data...</string>
+
+    <string name="price_500k">Rp500.000</string>
+    <string name="price_750k">Rp750.000</string>
+    <string name="price_1000k">Rp1.000.000</string>
+    <string name="price_short_500k">Rp500k</string>
+    <string name="price_short_750k">Rp750k</string>
+    <string name="price_short_1000k">Rp1000k</string>
+    <string name="rating_4_5_plus">4.5+</string>
+    <string name="rating_4_7_plus">4.7+</string>
+    <string name="facility_wifi">Wi-Fi</string>
+    <string name="facility_ac">AC</string>
+    <string name="facility_bathroom">Kamar Mandi Dalam</string>
+    <string name="facility_parking">Parkir</string>
+    <string name="facility_laundry">Laundry</string>
+
+    <string name="facility_kw_ac" formatted="false">ac</string>
+    <string name="facility_kw_fan" formatted="false">kipas</string>
+    <string name="facility_kw_wifi" formatted="false">wi-fi</string>
+    <string name="facility_kw_wifi_alt" formatted="false">wifi</string>
+    <string name="facility_kw_internet" formatted="false">internet</string>
+    <string name="facility_kw_bath" formatted="false">mandi</string>
+    <string name="facility_kw_bath_alt" formatted="false">km</string>
+    <string name="facility_kw_parking" formatted="false">parkir</string>
+    <string name="facility_kw_motorbike" formatted="false">motor</string>
+    <string name="facility_kw_kitchen" formatted="false">dapur</string>
+    <string name="facility_kw_cook" formatted="false">masak</string>
+
+    <string name="adapter_default_rating" formatted="false">4.7</string>
+    <string name="adapter_base_review_count" formatted="false">60</string>
+    <string name="adapter_review_step" formatted="false">23</string>
+    <string name="adapter_review_mod" formatted="false">70</string>
+    <string name="adapter_photo_count_mod3">1/8</string>
+    <string name="adapter_photo_count_mod2">1/7</string>
+    <string name="adapter_photo_count_default">1/6</string>
+    <string name="adapter_star_prefix">★</string>
+    <string name="adapter_photo_prefix">🖼</string>
+    <string name="adapter_pin_prefix">📍</string>
+    <string name="adapter_chevron_symbol">&gt;</string>
+    <string name="adapter_maps_web_query_url" formatted="false">https://www.google.com/maps/search/?api=1&amp;query=</string>
+
+    <string name="kos_item_default_room_a">Kamar A</string>
+    <string name="kos_item_default_room_b">Kamar B (AC + Balkon)</string>
+    <string name="kos_item_default_price" formatted="false">600000</string>
+    <string name="kos_item_default_room_b_price" formatted="false">650000</string>
+    <string name="kos_item_default_room_facilities">Kasur, Lemari, Wi-Fi</string>
+    <string name="kos_item_default_type">Kos Putri</string>
+    <string name="kos_item_default_distance">300 m dari Unimal</string>
+    <string name="kos_item_default_rating" formatted="false">4.8</string>
+    <string name="kos_item_default_review_count" formatted="false">120</string>
+    <string name="kos_item_default_address">Bukit Indah, Lhokseumawe</string>
+    <string name="kos_item_default_facilities">Wi-Fi, Kasur, Lemari, Kamar Mandi Dalam</string>
+
+    <string name="extra_open_tab" formatted="false">OPEN_TAB</string>
+    <string name="main_maps_web_query_url" formatted="false">https://www.google.com/maps/search/?api=1&amp;query=</string>
+    <string name="search_col_kos_listings" formatted="false">kos_listings</string>
+    <string name="search_field_favorite_user_ids" formatted="false">favoriteUserIds</string>
+    <string name="search_maps_web_query_url" formatted="false">https://www.google.com/maps/search/?api=1&amp;query=</string>
+    <string name="theme_prefs_name" formatted="false">koskita_theme_prefs</string>
+    <string name="theme_key_dark_mode" formatted="false">is_dark_mode</string>
+    <string name="home_greeting_user">Halo, %1$s! 👋</string>
+    <string name="home_badge_max">MAX</string>
+    <string name="home_card_rating_format">%1$s</string>
+    <string name="home_card_distance_format">%1$s</string>
+</resources>
